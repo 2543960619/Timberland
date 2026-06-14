@@ -1,6 +1,8 @@
 <!DOCTYPE html>
 <html>
 <head>
+	<meta http-equiv="X-Content-Type-Options" content="nosniff">
+	<meta http-equiv="X-Frame-Options" content="SAMEORIGIN">
 	<title></title>
 	<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
 	<link rel="stylesheet" type="text/css" href="css/mycss.css">
@@ -10,7 +12,7 @@
 
 	<script type="text/javascript" src="js/myfocus-2.0.1.min.js"></script>
 	<link rel="stylesheet" type="text/css" href="css/mF_fancy.css">
-	<script type="text/javascript" src="js/jquery-3.2.1.min.js"></script>
+	<script type="text/javascript" src="js/jquery-3.7.1.min.js"></script>
 </head>
 <body>
 	<div id="header">
@@ -59,7 +61,7 @@
 	<div id="main-login">
 		<h2>用户登陆</h2>
 		<div id="login">
-			<form action="" name="regForm" method="get">
+			<form action="" name="regForm" method="post" autocomplete="off">
 				<div id="username">
 					<span>用户名：  <input type="text" name="username" placeholder="请输入用户名"></span>
 				</div>
@@ -72,7 +74,7 @@
 
 				<div id="button">
 					<input type="reset" name="reset" value="重置" style="height: 40px;width: 80px ; font-family: 微软雅黑;font-weight:bold;font-size: 16px; ">
-					<input type="submit" name="ok" value="登陆" style="height: 40px;width: 80px ; font-family: 微软雅黑;font-weight:bold;font-size: 16px; " onclick="login();">
+					<input type="submit" name="ok" value="登陆" style="height: 40px;width: 80px ; font-family: 微软雅黑;font-weight:bold;font-size: 16px; " onclick="return login();">
 				</div>
 				<div id="forget"><p>忘记密码？</p></div>
 				
