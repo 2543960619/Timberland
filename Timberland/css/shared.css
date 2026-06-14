@@ -1,0 +1,50 @@
+/**
+ * Shared styles extracted from duplicated page-specific CSS.
+ * Consolidates h2 headings, clearfix, and common inline style patterns.
+ */
+
+/* Clearfix utility */
+.clear {
+	clear: both;
+}
+
+/* Page section headings (was duplicated h2 rule in gouwuche_css, xiaiqingdan_css, about_css) */
+.page-title {
+	font-weight: bold;
+	font-family: 微软雅黑;
+	letter-spacing: 5px;
+	padding-top: 15px;
+	padding-bottom: 25px;
+}
+
+/* Product name label (was inline: font-family: 微软雅黑;font-weight:bold;) */
+.product-name {
+	font-family: 微软雅黑;
+	font-weight: bold;
+}
+
+/* Product price in blue (was inline: font-family: 微软雅黑;color:#4B66B2;) */
+.product-price {
+	font-family: 微软雅黑;
+	color: #4B66B2;
+}
+
+/* Highlight price in gold (was inline: font-family: 微软雅黑;color:#F8AE19;) */
+.highlight-price {
+	font-family: 微软雅黑;
+	color: #F8AE19;
+}
+
+/* Common description text style */
+.text-msyh {
+	font-family: 微软雅黑;
+}
+
+/* Form button common style (was inline on login/register buttons) */
+.form-btn {
+	height: 40px;
+	width: 80px;
+	font-family: 微软雅黑;
+	font-weight: bold;
+	font-size: 16px;
+}
